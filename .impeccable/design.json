@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T10:00:00.000Z",
+  "title": "Design System: Sổ chuyến",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Ticket Stock",
+        "canonical": "#f4efe2",
+        "tonalRamp": ["#221d14", "#3a3225", "#564b38", "#756650", "#96876c", "#b8aa8f", "#d8ceba", "#f4efe2"]
+      },
+      "paper-raised": {
+        "role": "neutral",
+        "displayName": "Counterfoil White",
+        "canonical": "#fbf8ef",
+        "tonalRamp": ["#262017", "#3f3729", "#5b503d", "#7a6c55", "#998c73", "#bab096", "#dbd3c0", "#fbf8ef"]
+      },
+      "paper-recessed": {
+        "role": "neutral",
+        "displayName": "Recessed Stock",
+        "canonical": "#ece5d3",
+        "tonalRamp": ["#201b12", "#383023", "#534936", "#71644c", "#8f8268", "#ada188", "#ccc2ac", "#ece5d3"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Thermal Ink",
+        "canonical": "#1a1813",
+        "tonalRamp": ["#000000", "#1a1813", "#332f26", "#4c4639", "#665f4e", "#807966", "#9b9480", "#b6af9b"]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#57503f",
+        "tonalRamp": ["#0c0a06", "#221e14", "#3a3425", "#57503f", "#746b56", "#91876f", "#afa58c", "#cdc4ab"]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "#655e4b",
+        "tonalRamp": ["#12100a", "#282414", "#403a27", "#5a523b", "#756b50", "#91866a", "#aea287", "#cbc0a5"]
+      },
+      "pine": {
+        "role": "primary",
+        "displayName": "Ticket Pine",
+        "canonical": "#123f33",
+        "tonalRamp": ["#071b16", "#0b2e25", "#123f33", "#1b5343", "#2a6b57", "#4c8a76", "#84b2a2", "#c4d9d1"]
+      },
+      "pine-deep": {
+        "role": "primary",
+        "displayName": "Pine Deep",
+        "canonical": "#0b2e25",
+        "tonalRamp": ["#04120e", "#071f19", "#0b2e25", "#123f33", "#1b5343", "#2a6b57", "#4c8a76", "#84b2a2"]
+      },
+      "pine-bright": {
+        "role": "primary",
+        "displayName": "Pine Bright",
+        "canonical": "#1d5a48",
+        "tonalRamp": ["#0a241c", "#0f3328", "#154433", "#1d5a48", "#2a6b57", "#4c8a76", "#84b2a2", "#c4d9d1"]
+      },
+      "stamp": {
+        "role": "secondary",
+        "displayName": "Rubber Stamp Vermilion",
+        "canonical": "#b8371a",
+        "tonalRamp": ["#2a0b04", "#4d1408", "#6e1e0d", "#8f2a15", "#b8371a", "#d55c3f", "#e89480", "#f6cfc5"]
+      },
+      "credit": {
+        "role": "support",
+        "displayName": "Ledger Credit",
+        "canonical": "#14624a",
+        "tonalRamp": ["#04170f", "#082a1d", "#0e402d", "#14624a", "#2c7f63", "#52a084", "#8bc3ae", "#c8e4d8"]
+      },
+      "debit": {
+        "role": "support",
+        "displayName": "Ledger Debit",
+        "canonical": "#a33419",
+        "tonalRamp": ["#240702", "#421007", "#661a0b", "#8b2410", "#a33419", "#c35a3d", "#df9179", "#f4cabd"]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "#d6cdb8",
+        "tonalRamp": ["#3a3325", "#584f3b", "#766c54", "#948a70", "#b0a78d", "#c8bfa6", "#ded6c2", "#f0e9d9"]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "#b3a88e",
+        "tonalRamp": ["#2e281b", "#4a4230", "#665c45", "#83775c", "#9e9276", "#b9ad92", "#d2c8b0", "#ebe4d4"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Trip Display",
+        "purpose": "The trip name only; 42px desktop, 31px mobile."
+      },
+      "headline": {
+        "displayName": "Sheet Headline",
+        "purpose": "Sheet titles and the Sổ chi section heading; uppercase condensed."
+      },
+      "title": {
+        "displayName": "Record Title",
+        "purpose": "Expense titles and manifest names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy, notes, and form text."
+      },
+      "label": {
+        "displayName": "Signage Label",
+        "purpose": "Table headers, panel titles, field labels, and brand; uppercase with tracked caps."
+      },
+      "money": {
+        "displayName": "Fare Data",
+        "purpose": "Every amount, serial, date, and seat code; tabular, right-aligned."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mobile-action-bar",
+        "value": "0 -10px 28px rgba(18,32,26,0.18)",
+        "purpose": "Lifts the fixed primary action above the ledger on phones."
+      },
+      {
+        "name": "toast",
+        "value": "0 10px 30px rgba(10,22,18,0.28)",
+        "purpose": "The only other shadow: transient confirmation above the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "sheet-in",
+        "value": "240ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Right drawer and bottom sheet entrance."
+      },
+      {
+        "name": "fade-in",
+        "value": "180ms ease-out",
+        "purpose": "Dialog scrim and centered settings dialog."
+      },
+      {
+        "name": "stamp-in",
+        "value": "260ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "The settled stamp's one scale-and-rotate entrance."
+      },
+      {
+        "name": "state-hover",
+        "value": "130–150ms ease",
+        "purpose": "Hover and colour changes on rows, buttons, and chips."
+      }
+    ],
+    "breakpoints": [
+      { "name": "phone", "value": "640px" },
+      { "name": "phone-action-bar", "value": "720px" },
+      { "name": "ledger-reflow", "value": "760px" },
+      { "name": "single-column", "value": "1080px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The cream action on the pine band; one per band.",
+      "html": "<div class=\"ds-band\"><button class=\"ds-btn-primary\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg>Ghi khoản chi</button></div>",
+      "css": ".ds-band { background: #123f33; padding: 24px; } .ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 15px; border: 1px solid #f4efe2; border-radius: 4px; background: #f4efe2; color: #0b2e25; font: 500 14.5px/1 Barlow, Arial, sans-serif; cursor: pointer; transition: background 150ms ease; } .ds-btn-primary:hover { background: #ffffff; border-color: #ffffff; } .ds-btn-primary:focus-visible { outline: 2px solid #f4efe2; outline-offset: 2px; }"
+    },
+    {
+      "name": "Green Button",
+      "kind": "button",
+      "refersTo": "button-green",
+      "description": "The form submit and mobile action fill.",
+      "html": "<button class=\"ds-btn-green\">Lưu khoản chi</button>",
+      "css": ".ds-btn-green { height: 44px; padding: 0 15px; border: 1px solid #123f33; border-radius: 4px; background: #123f33; color: #f4efe2; font: 500 14.5px/1 Barlow, Arial, sans-serif; cursor: pointer; transition: background 150ms ease; } .ds-btn-green:hover { background: #0b2e25; border-color: #0b2e25; } .ds-btn-green:focus-visible { outline: 2px solid #1e6b54; outline-offset: 2px; }"
+    },
+    {
+      "name": "Amount Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "The sheet's focal input: a large tabular amount with the đồng mark inside the field.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Số tiền</span><span class=\"ds-amount\"><input value=\"1.150.000\" inputmode=\"numeric\" aria-label=\"Số tiền\" /><span class=\"ds-unit\">₫</span></span></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: Barlow, Arial, sans-serif; } .ds-label { font: 600 10px/1 'Barlow Condensed', Arial, sans-serif; letter-spacing: .13em; text-transform: uppercase; color: #57503f; } .ds-amount { position: relative; display: block; } .ds-amount input { width: 100%; height: 56px; padding: 0 36px 0 12px; border: 1px solid #b3a88e; border-radius: 3px; background: #fbf8ef; color: #1a1813; font: 500 22px/1 'Overpass Mono', ui-monospace, monospace; letter-spacing: -.02em; } .ds-amount input:focus-visible { border-color: #123f33; outline: 2px solid #123f33; outline-offset: 0; } .ds-unit { position: absolute; top: 50%; right: 12px; transform: translateY(-50%); font: 400 15px/1 'Overpass Mono', monospace; color: #655e4b; pointer-events: none; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip-filter-selected",
+      "description": "Rectangular filter chips; the selected chip is ink, never a tint.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip ds-on\">Tất cả</button><button class=\"ds-chip\">Dũng</button><button class=\"ds-chip\">Linh</button></div>",
+      "css": ".ds-chips { display: flex; gap: 6px; flex-wrap: wrap; } .ds-chip { height: 40px; padding: 0 13px; border: 1px solid #b3a88e; border-radius: 3px; background: transparent; color: #57503f; font: 500 13px/1 Barlow, Arial, sans-serif; cursor: pointer; } .ds-chip:hover { background: #ece5d3; color: #1a1813; } .ds-chip.ds-on { background: #1a1813; border-color: #1a1813; color: #f4efe2; } .ds-chip:focus-visible { outline: 2px solid #1e6b54; outline-offset: 2px; }"
+    },
+    {
+      "name": "Counterfoil Row",
+      "kind": "custom",
+      "description": "The signature expense record: serial, title, payer seat, share, amount.",
+      "html": "<button class=\"ds-row\"><span class=\"ds-date\"><span>18/12</span><span class=\"ds-serial\">V-01</span></span><span class=\"ds-title\"><span>Xe limousine khứ hồi</span><span class=\"ds-cat\">Đi lại</span></span><span class=\"ds-payer\"><span class=\"ds-seat\">A1</span>Dũng</span><span class=\"ds-split\"><span>5 người</span><span class=\"ds-per\">600.000/người</span></span><span class=\"ds-amount-value\">3.000.000 ₫</span></button>",
+      "css": ".ds-row { display: grid; grid-template-columns: 82px 1fr 132px 96px 138px; align-items: center; width: 100%; padding: 13px 12px; border: 0; border-bottom: 1px solid #d6cdb8; border-top: 1.5px solid #1a1813; background: #f4efe2; color: #1a1813; text-align: left; font-family: Barlow, Arial, sans-serif; cursor: pointer; } .ds-row:hover { background: rgba(18,63,51,.05); } .ds-row:focus-visible { outline: 2px solid #1e6b54; outline-offset: -3px; } .ds-date { display: flex; flex-direction: column; gap: 2px; font: 500 12.5px/1.2 'Overpass Mono', monospace; } .ds-serial { font-size: 9.5px; color: #655e4b; letter-spacing: .08em; } .ds-title { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding-right: 10px; } .ds-title > span:first-child { font-size: 15px; font-weight: 500; } .ds-cat { width: max-content; padding: 1px 5px; border: 1px solid #b3a88e; border-radius: 2px; font: 600 9px/1.5 'Barlow Condensed', Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #57503f; } .ds-payer { display: flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 500; } .ds-seat { padding: 1px 4px; border: 1px solid #b3a88e; border-radius: 2px; font: 500 9px/1.5 'Overpass Mono', monospace; color: #57503f; } .ds-split { display: flex; flex-direction: column; gap: 1px; font-size: 12px; font-weight: 500; color: #57503f; } .ds-per { font: 400 10px/1.3 'Overpass Mono', monospace; color: #655e4b; } .ds-amount-value { font: 500 14.5px/1.2 'Overpass Mono', monospace; letter-spacing: -.02em; text-align: right; white-space: nowrap; }"
+    },
+    {
+      "name": "Settled Stamp",
+      "kind": "custom",
+      "description": "The one vermilion moment: double-outlined, rotated, printed when the trip is square.",
+      "html": "<div class=\"ds-stamp\"><strong>Đã chốt sổ</strong><span>0 ₫ còn lại</span></div>",
+      "css": ".ds-stamp { display: flex; flex-direction: column; align-items: center; gap: 5px; width: max-content; margin: 22px auto; padding: 10px 16px; border: 2px solid #b8371a; outline: 1px solid #b8371a; outline-offset: 3px; border-radius: 3px; color: #b8371a; transform: rotate(-2deg); font-family: 'Barlow Condensed', Arial, sans-serif; } .ds-stamp strong { font-size: 21px; line-height: 1; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; } .ds-stamp span { font: 400 9.5px/1 'Overpass Mono', monospace; letter-spacing: .1em; text-transform: uppercase; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Counterfoil Ledger",
+    "overview": "The system is a ticket book for one trip. The trip header is the bus stub, each expense is a numbered counterfoil, and the end of the trip is a rubber stamp. The world enters only through type, palette, density, and that one signature move; the ledger, the sheet, and the controls stay standard web patterns so a treasurer can work without decoding a metaphor. The surface is warm, exact, and unromantic about money. Cream stock and a single deep pine band carry the identity; vermilion is reserved for the settlement stamp and destructive actions, never decoration. Numbers are the loudest thing on the page: mono, tabular, aligned to one hard column. Everything else is hairline rules, condensed labels, and quiet density.",
+    "keyCharacteristics": [
+      "One full-bleed pine band per surface, ended by a perforated edge.",
+      "Cream paper, ink rules, and flat tonal layers instead of shadows and cards.",
+      "Money always in Overpass Mono, right-aligned, one column.",
+      "Serials (V-01) and seat codes (A1) as the counterfoil's proof of record.",
+      "One vermilion stamp moment when the trip settles."
+    ],
+    "rules": [
+      {
+        "name": "The One Stamp Rule",
+        "body": "Vermilion never decorates. It is the settled stamp, a \"đã trả\" action, a destructive action, or an error — nothing else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper Ground Rule",
+        "body": "There is one cream, one pine, and no gradients. Depth comes from the recessed/raised cream pair and ink rules.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Column Rule",
+        "body": "Every amount is mono, tabular, right-aligned, and shares the same right edge down the ledger and the manifest.",
+        "section": "typography"
+      },
+      {
+        "name": "The Signage Label Rule",
+        "body": "Condensed capitals belong to labels and signs. Body, inputs, and buttons stay in Barlow; never set a paragraph in the condensed face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "If a surface needs separation, use a border, a tonal cream, or a rule — not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep one pine band per surface and end it with the perforated edge.",
+      "Do set every amount in Overpass Mono, tabular, right-aligned, to the same edge.",
+      "Do carry the counterfoil serial (V-01) and seat code (A1) into any new record view.",
+      "Do use the cream pair (stock / counterfoil white) plus ink rules to separate surfaces.",
+      "Do reserve vermilion for settlement, destructive actions, and errors.",
+      "Do keep controls standard: native selects, date inputs, checkboxes, dialogs, and one primary action."
+    ],
+    "donts": [
+      "Don't introduce a second brand color or a gradient; the ticket has one green and one stamp.",
+      "Don't put amounts in Barlow or headings in mono; the two voices do not swap.",
+      "Don't soften panels with large radii, floating shadows, or glass; the paper is flat and cut.",
+      "Don't turn every row into a ticket stub; one counterfoil pattern and one stamp are the whole world.",
+      "Don't use vermilion for hover, selection, or category tags; that would spend the stamp.",
+      "Don't add a second decorative motif from the travel world (no route maps, no mountain silhouettes, no fabric patterns)."
+    ]
+  }
+}
