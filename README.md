@@ -37,11 +37,10 @@ Realtime đã bật trong schema để máy khác thấy khoản mới sau vài 
 
 ## Deploy
 
-```bash
-npm run build
-```
-
-Deploy thư mục `dist/` lên Vercel, Netlify, Cloudflare Pages hoặc bất kỳ static host nào; nhớ khai báo hai biến `VITE_SUPABASE_URL` và `VITE_SUPABASE_ANON_KEY` trong phần Environment Variables.
+- Bản đang chạy: https://linhdangquang.github.io/sapa-thu-chi/ (GitHub Pages, phục vụ từ nhánh `gh-pages`).
+- Cập nhật: `npm run build` rồi đẩy nội dung `dist/` lên nhánh `gh-pages` (kèm file `.nojekyll`).
+- Muốn tự động bằng GitHub Actions: thêm workflow build + deploy; token `gh` hiện tại cần thêm scope `workflow` để đẩy file workflow.
+- Vẫn có thể deploy `dist/` lên Vercel, Netlify, Cloudflare Pages; nhớ khai báo hai biến `VITE_SUPABASE_URL` và `VITE_SUPABASE_ANON_KEY` trong Environment Variables.
 
 ## Bảo mật
 
